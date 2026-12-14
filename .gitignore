@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+datos/
+cache/
+modelos/
+*.npy
+*.pt
+*.zip
+.env

@@ -1,0 +1,14 @@
+# Colab ya trae torch, torchvision, transformers, scikit-learn, pandas y matplotlib.
+# Versiones exactas: se congelan desde Colab en evidencias/entorno.txt (nb 01).
+torch>=2.3
+torchvision>=0.18
+transformers>=4.50
+accelerate>=0.30
+easyocr>=1.7
+imagehash>=4.3
+kagglehub>=0.3
+scikit-learn>=1.4
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+pillow>=10.0

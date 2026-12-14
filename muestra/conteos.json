@@ -1,0 +1,22 @@
+{
+  "antes_mapeo": 6992,
+  "descartados": 4315,
+  "duplicados_phash": 12,
+  "por_particion": {
+    "train": {
+      "ofensivo": 1181,
+      "sarcastico": 274,
+      "positivo": 420
+    },
+    "val": {
+      "ofensivo": 253,
+      "sarcastico": 59,
+      "positivo": 90
+    },
+    "test": {
+      "ofensivo": 253,
+      "sarcastico": 57,
+      "positivo": 90
+    }
+  }
+}

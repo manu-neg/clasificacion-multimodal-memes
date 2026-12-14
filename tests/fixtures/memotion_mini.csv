@@ -1,0 +1,6 @@
+image_name,text_ocr,text_corrected,humour,sarcasm,offensive,motivational,overall_sentiment
+image_1.jpg,hello world,Hello world,funny,not_sarcastic,not_offensive,not_motivational,very_positive
+image_2.png,you idiot,You idiot,very_funny,general,hateful_offensive,not_motivational,negative
+image_3.jpg,so smart,So smart,funny,very_twisted,not_offensive,not_motivational,neutral
+image_4.jpg,,,not_funny,general,slight,not_motivational,neutral
+image_5.jpg,nice day,Nice day,funny,not_sarcastic,not_offensive,motivational,positive
